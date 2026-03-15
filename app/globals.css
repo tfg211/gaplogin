@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #020617;
+  --foreground: #f8fafc;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Optional: subtle scanline overlay for cyber feel */
+@media (prefers-reduced-motion: no) {
+  @keyframes scanline {
+    0%, 100% { opacity: 0.02; }
+    50% { opacity: 0.05; }
+  }
+}
